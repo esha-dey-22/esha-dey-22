@@ -1,4 +1,4 @@
-Last activity: 2026-11-28 23:59:02 UTC
+Last activity: 2026-11-30 00:44:41 UTC
 
 ### Random DSA Tip of the Day
-> Always analyze time complexity before coding.
+> Kadane's algorithm finds max subarray sum in O(n).
