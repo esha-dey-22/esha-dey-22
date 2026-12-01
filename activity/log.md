@@ -1,4 +1,4 @@
-Last activity: 2026-11-30 00:44:41 UTC
+Last activity: 2026-12-01 08:42:29 UTC
 
 ### Random DSA Tip of the Day
-> Kadane's algorithm finds max subarray sum in O(n).
+> Topological sort = BFS (Kahn's) or DFS on a DAG.
