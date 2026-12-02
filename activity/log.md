@@ -1,4 +1,4 @@
-Last activity: 2026-12-01 08:42:29 UTC
+Last activity: 2026-12-02 15:16:51 UTC
 
 ### Random DSA Tip of the Day
-> Topological sort = BFS (Kahn's) or DFS on a DAG.
+> Sliding window is two-pointer's smarter cousin.
