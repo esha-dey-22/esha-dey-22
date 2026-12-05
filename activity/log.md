@@ -1,4 +1,4 @@
-Last activity: 2026-12-03 19:57:52 UTC
+Last activity: 2026-12-05 01:20:05 UTC
 
 ### Random DSA Tip of the Day
-> Prefix sums solve subarray sum problems in O(1) per query.
+> Backtracking = try everything, undo what doesn't work.
