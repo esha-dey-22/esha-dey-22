@@ -1,4 +1,4 @@
-Last activity: 2026-12-06 00:32:21 UTC
+Last activity: 2026-12-07 00:37:04 UTC
 
 ### Random DSA Tip of the Day
-> Prefix sums solve subarray sum problems in O(1) per query.
+> Two-pointer technique saves O(n) space in many problems.
