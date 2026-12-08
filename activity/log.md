@@ -1,4 +1,4 @@
-Last activity: 2026-12-07 00:37:04 UTC
+Last activity: 2026-12-08 06:15:18 UTC
 
 ### Random DSA Tip of the Day
-> Two-pointer technique saves O(n) space in many problems.
+> HashMap lookups are O(1) average — use them aggressively.
