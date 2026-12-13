@@ -1,4 +1,4 @@
-Last activity: 2026-12-12 09:54:31 UTC
+Last activity: 2026-12-13 07:43:26 UTC
 
 ### Random DSA Tip of the Day
-> Trie is the go-to for prefix search problems.
+> Monotonic stack solves next greater element in O(n).
