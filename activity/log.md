@@ -1,4 +1,4 @@
-Last activity: 2026-12-13 07:43:26 UTC
+Last activity: 2026-12-14 08:15:04 UTC
 
 ### Random DSA Tip of the Day
-> Monotonic stack solves next greater element in O(n).
+> Binary search works on any monotonic function, not just sorted arrays.
