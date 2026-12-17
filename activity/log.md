@@ -1,4 +1,4 @@
-Last activity: 2026-12-17 00:35:34 UTC
+Last activity: 2026-12-17 22:27:41 UTC
 
 ### Random DSA Tip of the Day
-> Monotonic stack solves next greater element in O(n).
+> Sliding window is two-pointer's smarter cousin.
