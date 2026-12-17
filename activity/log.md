@@ -1,4 +1,4 @@
-Last activity: 2026-12-16 08:48:37 UTC
+Last activity: 2026-12-17 00:35:34 UTC
 
 ### Random DSA Tip of the Day
-> Union-Find is the cleanest solution for cycle detection in undirected graphs.
+> Monotonic stack solves next greater element in O(n).
