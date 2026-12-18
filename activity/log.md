@@ -1,4 +1,4 @@
-Last activity: 2026-12-17 22:27:41 UTC
+Last activity: 2026-12-18 22:25:00 UTC
 
 ### Random DSA Tip of the Day
-> Sliding window is two-pointer's smarter cousin.
+> For interval problems, always sort by start time first.
