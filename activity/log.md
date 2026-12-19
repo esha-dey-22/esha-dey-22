@@ -1,4 +1,4 @@
-Last activity: 2026-12-18 22:25:00 UTC
+Last activity: 2026-12-19 21:39:53 UTC
 
 ### Random DSA Tip of the Day
-> For interval problems, always sort by start time first.
+> Backtracking = try everything, undo what doesn't work.
