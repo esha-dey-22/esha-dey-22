@@ -1,4 +1,4 @@
-Last activity: 2026-12-20 21:54:19 UTC
+Last activity: 2026-12-22 00:58:57 UTC
 
 ### Random DSA Tip of the Day
-> Always analyze time complexity before coding.
+> Memoization = recursion + cache. Start there before tabulation.
