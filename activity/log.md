@@ -1,4 +1,4 @@
-Last activity: 2026-12-23 23:29:31 UTC
+Last activity: 2026-12-24 23:13:58 UTC
 
 ### Random DSA Tip of the Day
-> Always consider integer overflow when multiplying large numbers.
+> Backtracking = try everything, undo what doesn't work.
