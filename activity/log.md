@@ -1,4 +1,4 @@
-Last activity: 2026-12-24 23:13:58 UTC
+Last activity: 2026-12-25 23:11:04 UTC
 
 ### Random DSA Tip of the Day
-> Backtracking = try everything, undo what doesn't work.
+> DFS uses a stack (implicit or explicit). BFS uses a queue. Always.
