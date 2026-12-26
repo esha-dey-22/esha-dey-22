@@ -1,4 +1,4 @@
-Last activity: 2026-12-25 23:11:04 UTC
+Last activity: 2026-12-26 22:23:37 UTC
 
 ### Random DSA Tip of the Day
-> DFS uses a stack (implicit or explicit). BFS uses a queue. Always.
+> For graph problems, always clarify: directed or undirected? Weighted?
