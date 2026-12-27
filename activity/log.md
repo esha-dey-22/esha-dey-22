@@ -1,4 +1,4 @@
-Last activity: 2026-12-26 22:23:37 UTC
+Last activity: 2026-12-27 22:38:29 UTC
 
 ### Random DSA Tip of the Day
-> For graph problems, always clarify: directed or undirected? Weighted?
+> Kadane's algorithm finds max subarray sum in O(n).
