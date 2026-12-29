@@ -1,4 +1,4 @@
-Last activity: 2026-12-27 22:38:29 UTC
+Last activity: 2026-12-29 02:04:32 UTC
 
 ### Random DSA Tip of the Day
-> Kadane's algorithm finds max subarray sum in O(n).
+> HashMap lookups are O(1) average — use them aggressively.
