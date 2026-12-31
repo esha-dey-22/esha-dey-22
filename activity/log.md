@@ -1,4 +1,4 @@
-Last activity: 2026-12-30 23:59:32 UTC
+Last activity: 2026-12-31 23:52:50 UTC
 
 ### Random DSA Tip of the Day
-> For graph problems, always clarify: directed or undirected? Weighted?
+> Union-Find is the cleanest solution for cycle detection in undirected graphs.
